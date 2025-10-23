@@ -23,8 +23,8 @@
   "main": "index.js",
   "scripts": {
     "preinstall": "npx only-allow pnpm",
-    "build": "tsc && gulp build:icons",
-    "start": "pnpm build",
+    "build": "pnpm install && tsc && gulp build:icons",
+    "start": "sleep infinity",
     "dev": "tsc --watch",
     "format": "prettier nodes credentials --write",
     "lint": "eslint nodes credentials package.json",
